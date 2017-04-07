@@ -11,9 +11,9 @@ Migrations can be either scripts (such as .SQL scripts) or executable code and a
 Each target data store that will be managed with dotMigrator is expected to have an associated journal of migrations that have been applied. This journal is consulted when dotMigrator runs to determine which migrations and repeatable scripts, if any, need to be applied to bring the data structure up to the version matching the application being deployed. By tracking the migrations that have already been applied to a given data store, dotMigrator will also detect and prevent an attempt to deploy an incompatible version.
 
 With inspiration from:
-* Flyway
-* DbUp
-* DSMigrator
+* [Flyway](https://github.com/flyway/flyway)
+* [DbUp](https://github.com/DbUp/DbUp)
+* [DSMigrator](https://github.com/mbbx6spp/dsmigrator)
 * Several other similar tools
 
 ## SQL Script migrations
