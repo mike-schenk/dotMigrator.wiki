@@ -17,8 +17,6 @@ Other data storage systems such as document databases, or maybe even filesystems
 # Data structure changes are source code
 ... and should be in source control with the application code. It should be possible to compare tagged releases and see a textual representation of the data structure changes between them.
 
-# Branching is o.k.
-
 # Setting up a development environment should be easy
 
 # Rollback is rarely realistic
@@ -28,3 +26,13 @@ Some migrations can't be done as part of a transaction simply due to database li
 Sometimes the amount of data that needs to change is too large to effectively manage in a single transaction.
 
 # Minimizing application downtime is important
+
+# Repeatability is critical
+You have pre-production environments for development, testing and verification. Don't jeopardize your production release by deploying differently than you did in your testing/verification environment. Once a data store is under management with dotMigrator, _do not_ make data structure changes outside of dotMigrator.
+
+If you have multiple production instances, (i.e. for different customers), this is even more important.
+
+Even if you don't have multiple environments or instances, each developer should have a separate instance and they need to keep their own up-to-date with each other. 
+
+# Branching in source control is o.k.
+... but it's not o.k. in a single persistent data store. Your production database evolves linearly even if development is done concurrently in separate branches. Merging data structure changes in source control should not be a hard thing to do. This is why migrations are discovered and sequenced by their name and there aren't separate manifest files that would need to be merged.
