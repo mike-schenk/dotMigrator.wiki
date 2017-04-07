@@ -22,3 +22,9 @@ Other data storage systems such as document databases, or maybe even filesystems
 # Setting up a development environment should be easy
 
 # Rollback is rarely realistic
+
+# Transactions don't always work
+Some migrations can't be done as part of a transaction simply due to database limitations.
+Sometimes the amount of data that needs to change is too large to effectively manage in a single transaction.
+
+# Minimizing application downtime is important
