@@ -4,7 +4,7 @@ Two problems:
 1. different migration scripts for different targets
 
 # SQL is the DSL
-Instead of inventing a fluent interface or other DSL to describe
+Instead of inventing a fluent interface or other DSL to describe the data structure, SQL is already a complete language for making the changes needed in a SQL database
 
 # SQL isn't always enough
 Sometimes data structure changes mean that data needs to be re-processed in some way through application code which can't easily be done in SQL.
