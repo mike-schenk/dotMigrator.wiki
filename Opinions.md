@@ -11,6 +11,14 @@ Sometimes data structure changes mean that data needs to be re-processed in some
 
 Or even if it can be done in SQL, it would mean re-writing code that already exists in the application code
 
-# Relational databases aren't the only places where data structure needs to be migrated
+# Relational databases aren't the only thing
+Other data storage systems such as document databases, or maybe even filesystems hold data structures that may need to be declared up-front, or at least contain data whose "shape" needs to change during application upgrades.
 
-# Data structure definitions should be source-controlled like application code
+# Data structure changes are source code
+... and should be in source control with the application code. It should be possible to compare tagged releases and see a textual representation of the data structure changes between them.
+
+# Branching is o.k.
+
+# Setting up a development environment should be easy
+
+# Rollback is rarely realistic
