@@ -14,6 +14,9 @@ With inspiration from:
 * [Flyway](https://github.com/flyway/flyway)
 * [DbUp](https://github.com/DbUp/DbUp)
 * [DSMigrator](https://github.com/mbbx6spp/dsmigrator)
+
+Can also be compared with
+* [RoundHousE](https://github.com/chucknorris/roundhouse/wiki/Features)
 * Several other similar tools
 
 ## SQL Script migrations
