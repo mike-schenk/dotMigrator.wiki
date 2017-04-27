@@ -1,5 +1,5 @@
 Create an executable or include code such as the following in some part of your application that can run during installation or deployment:
-
+```csharp
     // create an appropriate progressReporter
     var progressReporter = new ConsoleProgressReporter();
 
@@ -23,5 +23,5 @@ Create an executable or include code such as the following in some part of your 
     migrator = new Migrator(journal, migrationsProvider, progressReporter, false);
 
     migrator.DeployOffline();
-
+```
  
