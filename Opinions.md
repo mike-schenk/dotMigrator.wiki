@@ -1,4 +1,4 @@
-Every piece of software encodes certain opinions. These are a sampling of the opinions that are manifest in the design of dotMigrator.
+Every piece of software encodes certain opinions. These are the primary opinions that are manifest in the design of dotMigrator.
 
 # Schema comparison tools aren't enough
 Two problems: 
