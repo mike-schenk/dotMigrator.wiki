@@ -1,6 +1,8 @@
 # Version 1.0
 * Support SQL Server target
 * Run SQL scripts via SQL Server SMO
+* Console reporter
+* TeamCity reporter to keep build log clean during deployments
 * Single-table journal with configurable table name
 * Handle .SQL script migrations and stored code definitions from files
 * Handle .SQL scripts from assembly-embedded resources
@@ -19,3 +21,4 @@
 * Support PostgreSQL target
 * Support other targets
 * Include label in deployment journal to track arbitrary release number/build number/etc.
+* Improved console output
