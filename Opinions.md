@@ -18,7 +18,7 @@ Other data storage systems such as document databases, or maybe even filesystems
 ... and should be in source control with the application code. It should be possible to compare tagged releases and see a textual representation of the data structure changes between them.
 
 # Setting up a development environment should be easy
-Ideally, the steps are 1) install and appropriate IDE, 2) retrieve source code, 3) build, 4) run.
+Ideally, the steps are 1) install an appropriate IDE, 2) retrieve source code, 3) build, 4) run.
 Therefore, dotMigrator should be easy to integrate into the project's Build and/or run steps.
 
 # Rollback is rarely realistic
