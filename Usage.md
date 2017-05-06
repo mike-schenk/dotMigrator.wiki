@@ -20,7 +20,7 @@ Create an executable or include code such as the following in some part of your 
         runner
     );
 
-    migrator = new Migrator(journal, migrationsProvider, progressReporter, false);
+    migrator = new Migrator(journal, scriptMigrationsProvider, progressReporter, false);
 
     migrator.DeployOffline();
 ```
