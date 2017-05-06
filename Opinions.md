@@ -1,3 +1,5 @@
+Every piece of software encodes certain opinions. These are a sampling of the opinions that are embodied in the design of dotMigrator.
+
 # Schema comparison tools aren't enough
 Two problems: 
 1. avoiding data loss
