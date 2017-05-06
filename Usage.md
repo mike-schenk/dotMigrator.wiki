@@ -51,4 +51,6 @@ Create an executable or include code such as the following in some part of your 
 
 # Deploy Offline followed by Online Migrations
 
+# Prepare a new database for deployments
+
 # Baseline an existing database
