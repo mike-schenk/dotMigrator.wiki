@@ -18,6 +18,8 @@ Other data storage systems such as document databases, or maybe even filesystems
 ... and should be in source control with the application code. It should be possible to compare tagged releases and see a textual representation of the data structure changes between them.
 
 # Setting up a development environment should be easy
+Ideally, the steps are 1) install and appropriate IDE, 2) retrieve source code, 3) build, 4) run.
+Therefore, dotMigrator should be easy to integrate into the project's Build and/or run steps.
 
 # Rollback is rarely realistic
 
@@ -26,6 +28,7 @@ Some migrations can't be done as part of a transaction simply due to database li
 Sometimes the amount of data that needs to change is too large to effectively manage in a single transaction.
 
 # Minimizing application downtime is important
+If possible, migrations that affect a large amount of data should be written so that they can run while the application remains online. The application would be updated to work simultaneously with both the pre- and post-migrated data. Then the migration runs "online" until all the data can be migrated. Then the application could be updated again to work with only the post-migrated data.
 
 # Repeatability is critical
 You have pre-production environments for development, testing and verification. Don't jeopardize your production release by deploying differently than you did in your testing/verification environment. Once a data store is under management with dotMigrator, _do not_ make data structure changes outside of dotMigrator.
