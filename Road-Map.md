@@ -2,7 +2,7 @@
 * Support SQL Server target (done)
 * Run SQL scripts via SQL Server SMO (done)
 * Console reporter (done)
-* TeamCity reporter to keep build log clean during deployments
+* TeamCity reporter to keep build log clean during deployments (done)
 * Single-table journal with configurable table name
 * Handle .SQL script migrations and stored code definitions from files (done)
 * Handle .SQL scripts from assembly-embedded resources
