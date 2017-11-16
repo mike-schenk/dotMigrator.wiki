@@ -6,8 +6,8 @@
 * Handle .SQL script migrations and stored code definitions from files (done)
 * Separate "plan" and "deploy" phases to allow detection of needed downtime (done)
 * Ability to identify specific migrations as "online" and options to run offline + online migrations, only offline migrations, or only online migrations. (done)
-* Single-table journal with configurable table name
-* Run SQL Server scripts via SQLCMD
+* Single-table journal with configurable table name (in progress)
+* Run SQL Server scripts via SQLCMD (in progress)
 * Optionally find scripts in subfolders
 * Ability to load test data
 * Distribute as NuGet package(s) with published symbols and source
@@ -17,7 +17,6 @@
 * Handle migrations and stored code definitions written as code
 * Handle .SQL scripts from assembly-embedded resources
 * Support PostgreSQL target
-
 * Run SQL Server scripts via ADO.Net
 * Support RavenDb target
 * Option to deploy migrations only up to a specified one, rather than all available migrations
